@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Engine",
+  "description": "An AI-powered resume tailoring and Talent-Sync platform that helps users organize, validate, and dynamically customize their professional portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
